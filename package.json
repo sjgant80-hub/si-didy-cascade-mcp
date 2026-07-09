@@ -1,0 +1,28 @@
+{
+  "name": "@ai-native-solutions/si-didy-cascade-mcp",
+  "version": "1.0.0",
+  "description": "si-didy-cascade MCP server · stdio wrapper around @ai-native-solutions/si-didy-cascade-sdk",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "si-didy-cascade-mcp": "src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["si-didy-cascade", "mcp", "model-context-protocol", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/si-didy-cascade-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/si-didy-cascade-sdk": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
